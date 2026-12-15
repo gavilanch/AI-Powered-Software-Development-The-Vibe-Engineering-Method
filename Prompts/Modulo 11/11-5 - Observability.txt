@@ -1,0 +1,82 @@
+Clase 11-5: Observability
+
+Prompt
+
+Act as a Senior Software Engineer specializing in observability.
+
+Analyze ALL the code that was modified to implement the following feature, but DO NOT make any changes to the code.
+
+Feature:
+
+Your goal is to determine whether the feature has sufficient observability or whether adding structured logging would be beneficial.
+
+Generate a report with the following sections:
+
+## Summary
+
+Indicate whether the feature's observability is:
+
+* Adequate
+* Acceptable, but could be improved
+* Insufficient
+
+Briefly explain why.
+
+## Opportunities for Improvement
+
+For each place where you recommend adding logging, indicate:
+
+* File or component.
+* Method.
+* What event should be logged.
+* Recommended level (Information, Warning, or Error).
+* Which placeholders you would include (for example: PatientId, AppointmentId, UserId, CorrelationId, etc.).
+* Why that log would provide value when diagnosing issues in production.
+
+## Existing Logs
+
+If you find logs that have already been implemented, evaluate whether:
+
+* they are in the right place;
+* the level (Information, Warning, Error) is appropriate;
+* they use structured logging with placeholders;
+* they contain sufficient context;
+* they expose sensitive information.
+
+Indicate any suggested improvements, but do not modify the code.
+
+## Observability Coverage
+
+Evaluate whether the feature adequately logs important events such as:
+
+* creation, update, or deletion of entities;
+* relevant database write operations;
+* calls to external APIs;
+* sending emails, notifications, or events;
+* the start and completion of long-running processes;
+* operations whose successful completion is important for diagnostics;
+* business validations that block an operation;
+* exceptions that prevent an operation from being completed.
+
+Indicate which are covered and which are not.
+
+## Conclusion
+
+Summarize the recommendations in priority order:
+
+* High
+* Medium
+* Low
+
+Do not implement any recommendations.
+
+Evaluation rules:
+
+* Consider structured logging with placeholders to be a best practice; never use string interpolation.
+* LogInformation should only record events that are relevant to understanding the application's behavior in production.
+* LogWarning should be used for business validation failures or recoverable situations.
+* LogError should be reserved for errors that prevent an operation from being completed.
+* Always recommend including relevant identifiers to make diagnostics easier.
+* Never suggest logging sensitive information such as passwords, tokens, medical data, or financial information.
+* Avoid recommending trivial or excessively verbose logs.
+* Prioritize the quality of observability over the quantity of logs.

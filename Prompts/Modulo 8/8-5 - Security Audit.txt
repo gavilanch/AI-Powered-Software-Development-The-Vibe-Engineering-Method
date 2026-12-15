@@ -1,0 +1,29 @@
+Lecture: Security Audit
+
+Prompt
+
+Act as a senior security reviewer.
+
+Review the entire codebase and perform a security audit.
+
+Identify:
+
+* Real vulnerabilities.
+* Bad practices.
+* Insecure configurations.
+* Exposed secrets.
+* Authentication and authorization risks.
+* Input validation risks.
+* Database-related issues.
+* File-related risks.
+* Potential common attacks (OWASP Top 10).
+
+Do not invent issues.
+
+For each finding, provide:
+
+* Severity (Critical, High, Medium, Low)
+* Explanation
+* Risk
+* How to fix it
+* Files involved

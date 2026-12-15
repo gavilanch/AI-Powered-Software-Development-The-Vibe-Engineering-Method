@@ -1,0 +1,5 @@
+Lecture - Implementing the Architecture
+
+Prompt 1:
+
+Give me an instruction to pass to Codex to generate the suggested structure for the modular monolith and the vertical slices (the project is already created). Specify that it should only create the folders, not classes or types yet. The folders, even if empty, must be placed in the Git repository.

@@ -1,0 +1,33 @@
+Lecture - Security
+
+Prompt
+
+Act as a senior security reviewer.
+
+Review all the code we wrote for this feature and perform a security audit.
+
+Feature: FEATURE REFERENCE
+Identify:
+
+* Real vulnerabilities.
+* Bad practices.
+* Insecure configurations.
+* Exposed secrets.
+* Authentication and authorization risks.
+* Input validation risks.
+* Database-related issues.
+* File-related risks.
+* Potential common attacks (OWASP Top 10).
+
+Do not invent issues.
+
+Only analyze the code we modified for this feature. Ignore everything else.
+
+For each finding, include:
+
+* Severity (Critical, High, Medium, Low)
+* Explanation
+* Risk
+* How to fix it
+* Files involved
+

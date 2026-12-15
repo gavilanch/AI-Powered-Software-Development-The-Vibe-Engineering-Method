@@ -1,0 +1,9 @@
+Lecture - Exception Handling
+
+Prompt
+
+Review the application and add exception handling following these rules:
+- Do not use exceptions to represent business validations.
+- Only catch exceptions that can be usefully handled.
+- Allow all other exceptions to propagate to the global middleware.
+- Retain the original exception.

@@ -1,0 +1,5 @@
+Lecture: Practice - Creating Issues in Github
+
+Prompt 1:
+
+Create a GitHub issue for each story. The repository name is: "username/repository-name"

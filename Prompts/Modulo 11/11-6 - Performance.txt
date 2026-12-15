@@ -1,0 +1,105 @@
+Lecture 11-6: Performance
+
+Prompt
+
+Act as a Senior Software Engineer specializing in ASP.NET Core application performance.
+
+Analyze ALL the code that was modified to implement the following feature, but DO NOT make any changes to the code.
+
+Feature:
+
+Your goal is not to optimize yet, but to identify potential bottlenecks and performance improvement opportunities that are worth investigating.
+
+Generate a report with the following sections:
+
+## Summary
+
+Indicate whether the feature appears to have a performance risk of:
+
+* Low
+* Medium
+* High
+
+Briefly explain why.
+
+## Potential Bottlenecks
+
+For each potential issue found, indicate:
+
+* File or component.
+* Affected method or flow.
+* What part of the code could affect performance.
+* Why it could become a bottleneck.
+* What evidence would be needed to confirm the hypothesis.
+* What impact you estimate it would have if it actually turns out to be a problem.
+* Investigation priority: High, Medium, or Low.
+
+## Specific Areas to Review
+
+Evaluate whether the feature introduces or modifies code related to:
+
+* Database queries.
+* Queries that could cause N+1 problems.
+* Unnecessary use of Include.
+* Queries without appropriate filters.
+* Lack of pagination.
+* Excessive loading of data into memory.
+* Use of ToList, AsEnumerable, or premature materialization.
+* Synchronous operations in web request flows.
+* Repeated calls to external services.
+* Expensive processing inside loops.
+* Serialization or deserialization of large objects.
+* Frequent or unnecessary database writes.
+* Transactions that are too broad.
+* Lack of caching for expensive and relatively stable data.
+* Inefficient use of files, streams, or blobs.
+* CPU-bound operations on the request thread.
+* Potential concurrency or blocking issues.
+
+Indicate which apply, which do not apply, and which require more evidence.
+
+## Evidence Needed
+
+Suggest what information should be collected to confirm or rule out the identified risks, for example:
+
+* Application Insights metrics;
+* response times by endpoint;
+* dependency traces;
+* SQL query duration;
+* number of queries per request;
+* memory consumption;
+* CPU usage;
+* expected data volume;
+* expected feature usage frequency;
+* number of concurrent users;
+* existing logs or telemetry;
+* load tests;
+* specific benchmarks.
+
+Do not invent metrics. If there is no evidence in the code, state that explicitly.
+
+## Investigation Recommendations
+
+Order the recommendations by priority:
+
+* High
+* Medium
+* Low
+
+For each recommendation, indicate what should be measured first before optimizing.
+
+## Conclusion
+
+Summarize whether it is worth optimizing now or whether the feature should first be instrumented, measured, or tested under load.
+
+Evaluation rules:
+
+* Do not modify the code.
+* Do not propose micro-optimizations.
+* Do not recommend cosmetic changes.
+* Do not assume something is a problem simply because it “could be.”
+* Clearly distinguish between suspicion, evidence, and estimated impact.
+* Prioritize issues that could significantly affect latency, throughput, memory, CPU, database performance, or scalability.
+* Pay particular attention to the impact in production and under concurrency.
+* If an improvement requires an architectural change, say so, but only if the potential impact justifies it.
+* If the code appears sufficiently efficient for the expected scale of the feature, state that clearly.

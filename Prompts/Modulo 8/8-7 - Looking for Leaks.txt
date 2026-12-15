@@ -1,0 +1,17 @@
+Lecture: Looking for Leaks
+
+Prompt
+
+Search for any secrets within the project.
+
+Include:
+
+* API keys
+* Tokens
+* Passwords
+* Connection strings
+* Secrets in appsettings files
+* Secrets in source code
+* Certificates
+* Hardcoded variables
+

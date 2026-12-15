@@ -1,0 +1,29 @@
+Lecture: Auditing the Work Done by the AI
+
+Prompt 1:
+
+Act as a user trying to book a medical appointment.
+
+Analyze this flow:
+
+- Search for availability
+- Select a time slot
+vConfirm the booking
+
+Identify:
+
+- Friction points for the user
+- Confusing information
+- Unnecessary steps
+- Potential UX issues
+- Suggested improvements
+
+Do not propose new features.
+
+Focus only on improving the existing experience.
+
+---------------------------------------------------------------------
+
+Prompt 2:
+
+Convert the suggested improvements into GitHub issues. Add a minimum acceptable version and acceptance criteria.

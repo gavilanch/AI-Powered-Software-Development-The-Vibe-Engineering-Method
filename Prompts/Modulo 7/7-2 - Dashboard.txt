@@ -1,0 +1,9 @@
+Lecture - Dashboard:
+
+Prompt:
+
+Use ImageGen to generate a high-quality UI mockup based on the following idea:
+
+A dashboard where we can view different types of information about our application, such as the number of doctors, the number of appointments booked per day (displayed in a chart), and other relevant metrics.
+
+

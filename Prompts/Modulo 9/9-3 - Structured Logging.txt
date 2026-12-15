@@ -1,0 +1,22 @@
+Clase: 9-3: Logging estructurado
+
+Prompt
+
+Review the application and add structured logging wherever it provides value for observability.
+
+Follow these rules:
+
+- Use structured logging with placeholders, never string interpolation.
+- Log the start and end of each use case.
+- Add LogInformation for important actions, for example:
+	- creating, updating, or deleting entities;
+	- writing to the database (SaveChanges, inserts, updates, or deletes);
+	- sending emails, notifications, or events;
+	- calls to external APIs;
+	- the start and end of long-running processes;
+	- any operation whose successful completion is relevant when diagnosing problems.
+- Add LogWarning when a business validation prevents an operation from being completed or when an unexpected but recoverable situation occurs.
+- Add LogError only when an exception prevents the operation from being completed.
+- Always include relevant identifiers (for example, PatientId, AppointmentId, UserId, OrderId) to make diagnosis easier.
+- Do not log sensitive information such as passwords, tokens, medical data, or financial information.
+- Do not add trivial logs that describe every line of code; log only events that provide value for understanding the application's behavior in production.

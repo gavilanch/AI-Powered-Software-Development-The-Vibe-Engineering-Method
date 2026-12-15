@@ -1,0 +1,5 @@
+Lecture - Implementing the User System
+
+Prompt:
+
+Implement the user system using ASP.NET Core Identity and EF Core. Keep in mind that this system is intended for clinic employees. Patients do not need to be logged in to book an appointment.

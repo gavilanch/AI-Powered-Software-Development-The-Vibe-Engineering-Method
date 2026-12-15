@@ -1,0 +1,38 @@
+Clase: 9-5: Telemetría
+
+Prompt
+
+Review this application as if you were an observability engineer responsible for preparing it for production.
+
+Your goal is to propose a useful telemetry strategy, not simply add events.
+
+Analyze the entire solution and identify:
+
+- The most important business processes.
+- Operations that are critical to the system's functionality.
+- Integrations with external services.
+- Background processes.
+- Potential bottlenecks.
+
+For each case, answer:
+
+- What event or metric should be recorded?
+- What question would this telemetry allow us to answer?
+- What properties should be included (IDs, duration, outcome, etc.)?
+- What would be the practical benefit of collecting this information?
+
+In addition, follow these rules:
+
+- Prioritize business events over implementation details.
+- Do not propose redundant telemetry if the platform already collects it automatically (for example, HTTP request duration, unhandled exceptions, HTTP calls, or SQL queries, when applicable).
+- Include only properties that are useful for filtering, grouping, or diagnosing problems.
+- Do not record sensitive information such as passwords, tokens, medical data, financial information, or unnecessary personal data.
+- Maintain consistent naming conventions across all events.
+- If you propose metrics, explain how they could later be used in dashboards or alerts.
+- If you determine that an event has little practical value, do not propose it.
+
+Do not modify the code yet.
+
+First, produce a report containing all recommendations, organized by priority (High, Medium, and Low), briefly explaining why each one provides value.
+
+Once the report is complete, wait for my approval before implementing the changes.

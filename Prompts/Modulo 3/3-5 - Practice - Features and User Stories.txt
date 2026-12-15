@@ -1,0 +1,64 @@
+Lecture: Practice - Features and User Stories
+
+Prompt 1:
+
+We are building an MVP for a medical appointment booking application.
+
+Your task:
+
+Convert this MVP into a list of system features.
+
+Rules:
+
+- Do not add functionality outside the MVP.
+- Do not include payments, authentication, medical records, advanced notifications, or video consultations.
+- For each feature, explain what system capability it represents.
+- Indicate which primary user benefits from it: patient, clinic, or both.
+
+Prompt 2:
+
+Based on the features above:
+
+Generate user stories for each feature.
+
+Format:
+
+As a [user type], I want [action or need], so that [benefit or outcome].
+
+Rules:
+
+- Keep the stories small.
+- Do not add functionality outside the MVP.
+- Avoid technical stories such as "As the system."
+- Each story should be able to be turned into a development task later.
+- Include a maximum of three stories per feature.
+
+Prompt 3:
+
+Act as a critical product manager.
+
+Review the previous user stories for a medical appointment booking MVP.
+
+MVP hypothesis:
+
+"Patients struggle to find and book an available appointment time that truly works for them."
+
+Your task:
+
+1. Identify stories that are too large, ambiguous, or duplicated.
+2. Suggest a simpler version whenever necessary.
+3. Explain which stories are essential for validating the hypothesis.
+
+Prompt 4:
+
+Give me a summarized list of the simplified user stories.
+
+Prompt 5:
+
+For each story, suggest the minimum acceptable version and acceptance criteria using the following format:
+
+Story: The user story
+
+Minimum acceptable version: The minimum acceptable version
+
+List of acceptance criteria

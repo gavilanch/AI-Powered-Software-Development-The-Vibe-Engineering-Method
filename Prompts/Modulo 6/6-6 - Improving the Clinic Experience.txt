@@ -1,0 +1,18 @@
+Lecture - Improving the Clinic Experience
+
+Prompt:
+
+Act as a clinic employee who needs to set up doctors and their available appointment slots.
+
+Analyze this flow:
+
+1. Create a doctor.
+2. Set up the doctor's available appointment slots.
+
+Identify:
+
+* User friction
+* Confusing information
+* Unnecessary steps
+* Potential UX issues
+* Suggested improvements

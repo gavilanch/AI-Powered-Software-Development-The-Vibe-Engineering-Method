@@ -1,0 +1,5 @@
+Lecture: Practice - Architecture for Personal Projects
+
+Prompt 1:
+
+Analyze the user stories and propose the simplest possible architecture to build an MVP in ASP.NET Core. Avoid over-engineering. Justify each decision.

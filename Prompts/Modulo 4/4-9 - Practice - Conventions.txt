@@ -1,0 +1,13 @@
+Lecture: Practice - Conventions
+
+Prompt 1:
+
+Propose minimum conventions for this project.
+
+Prompt 2:
+
+Review these conventions as if you were a pragmatic tech lead. Remove unnecessary, ambiguous, or overly rigid rules for an MVP.
+
+Prompt 3:
+
+Convert these conventions into a CONVENTIONS.md file for Codex to use when generating new features. Produce the content directly in Markdown format.

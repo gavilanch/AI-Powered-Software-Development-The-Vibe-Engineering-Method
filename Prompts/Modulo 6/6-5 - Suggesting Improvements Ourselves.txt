@@ -1,0 +1,5 @@
+Lecture: Suggesting Improvements Ourselves
+
+Prompt:
+
+/Grill-Me Regarding the appointment booking process, I want to add a step indicator that shows the steps required to book an appointment and highlights the user's current step. The user will be able to move forward and backward through the process, and the indicator will always show which step the user is currently on.

@@ -1,0 +1,57 @@
+Lecture: Practice - How to Design an MVP
+
+Prompt 1:
+
+I want to build a medical appointment booking system.
+Act as a product consultant.
+Generate a list of real problems faced by:
+- Patients
+- Doctors
+- Clinics
+when managing medical appointments.
+Do not propose solutions yet.
+Only identify problems.
+Group them by user type.
+
+
+Prompt 2:
+
+Analyze the problems listed above.
+If we had the budget to solve only one of them over the next 30 days, which one would you recommend solving first?
+Explain:
+- The impact on the user
+- How frequently the problem occurs
+- How easy it would be to validate
+- Its business potential
+
+
+Prompt 3:
+
+Given the following problem:
+"Patients have difficulty finding and booking an available time slot that actually works for them."
+Generate all the features that could be part of a solution.
+Do not limit yourself.
+Include both basic and advanced ideas.
+
+Prompt 4:
+
+Classify the previous features into three groups:
+1.	Essential for validating the product.
+2.	Desirable but not necessary.
+3.	Future features.
+Use the following criterion:
+“Can we prove that the idea works without this feature?”
+Explain each decision.
+
+
+Prompt 5:
+
+Using all the information above:
+Design an extremely small MVP.
+The goal is to validate whether patients want to book medical appointments online.
+Include only the essential features.
+Explain why each feature should be part of the MVP.
+
+Prompt 6:
+
+Create a concise list of the MVP’s features.

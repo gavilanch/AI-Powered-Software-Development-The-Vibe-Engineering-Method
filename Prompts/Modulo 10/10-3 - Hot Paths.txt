@@ -1,0 +1,101 @@
+Lecture - Hot Paths
+
+Prompt 1:
+
+I want to simulate production data for a medical appointment booking application.
+
+The goal is NOT to generate random numbers, but to create a realistic scenario that can be used to teach performance analysis.
+
+Generate internally consistent information so that there are one or two significant problems that students can discover through analysis.
+
+Include:
+
+1. The 10 most frequently used endpoints.
+
+For each one, provide:
+
+* HTTP method
+* Route
+* Requests per minute
+* Average response time
+* P95
+* P99
+* Error percentage
+
+2. The most expensive SQL queries.
+
+For each query, include:
+
+* Brief description
+* Average execution time
+* Number of executions per minute
+* Total time consumed per minute
+
+Make sure there is at least one N+1 problem and one query that needs an index.
+
+3. Three complete distributed traces.
+
+Each trace should show:
+
+* Controller
+* Services
+* Repositories
+* SQL queries
+* External HTTP calls
+* Time consumed by each operation
+
+Make one trace clearly slow because of an external HTTP call and another because of multiple SQL queries.
+
+4. Telemetry summary.
+
+Include:
+
+* Overall average response time
+* Five slowest endpoints
+* Five endpoints with the highest traffic
+* Slowest external dependencies
+* Operations with the highest CPU consumption
+* Operations with the highest memory consumption
+
+5. Context information.
+
+Briefly describe:
+
+* Approximate number of patients
+* Number of doctors
+* Number of appointments
+* Concurrent users
+* Peak hours
+
+Everything should be consistent with the metrics above.
+
+IMPORTANT:
+
+Do not directly reveal where the problems are.
+
+The data should allow a student to reach conclusions through analysis.
+
+The scenario should feel like a real application running in production.
+
+
+-----------------------------------------------------------
+
+Prompt 2:
+
+Create a text document containing this information so I can provide it to Codex in another session. This document should be a local file; do not upload it to the repository.
+
+
+-----------------------------------------------------------
+
+Prompt 3:
+
+These are the average response times for my application's endpoints: (see attached file).
+Analyze the information as if you were an engineer specializing in performance.
+Do not limit your analysis to simply ranking the endpoints by response time.
+Also consider:
+
+* Frequency of use.
+* Business impact.
+* Potential implementation effort.
+* Expected return from the optimization.
+  At the end, rank the top three optimizations you would implement first and justify your decisions.

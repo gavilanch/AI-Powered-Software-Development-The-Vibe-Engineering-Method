@@ -1,0 +1,31 @@
+Lecture - Exceptions
+
+Prompt
+
+Prompt
+
+Act as a senior software engineer.
+
+Review all the code we wrote for this feature and verify its exception handling.
+
+Feature:
+
+Guidelines:
+
+* Do not use exceptions to represent business validation failures.
+* Only catch exceptions that can be handled meaningfully.
+* Allow all other exceptions to propagate to the global middleware.
+* Preserve the original exception.
+
+Do not invent issues.
+
+Only analyze the code we modified for this feature. Ignore everything else.
+
+For each finding, include:
+
+* Severity (Critical, High, Medium, Low)
+* Explanation
+* Risk
+* How to fix it
+* Files involved
+

@@ -1,0 +1,26 @@
+Lecture - Skills
+
+Skill 1:
+
+---
+name: my-command
+description: Test skill
+---
+
+When the user invokes this skill, it prints "hello world" and does nothing else.
+
+-----------------------------------------------------------------------
+
+Skill 2:
+
+---
+name: to-pr
+description: Does a commit, push and creates a pull request
+---
+
+Do a commit, do a push, and do a pull request that closes the corresponding issue. If no issue is provided, just do a commit, push and pull request. Do not attempt to create an issue.
+
+The commit message should be brief and in imperative form, for example: "Fixes issue #123: Corrected the calculation of the total amount". If no issue is provided, the commit message should be a brief description of the changes made, for example: "Refactored the user authentication module for better performance".
+
+If an issue is provided, the commit message should include the issue number in the format "#123" to link the commit to the corresponding issue.
+

@@ -1,0 +1,11 @@
+Lecture: Practice - Vertical Slice Architecture
+
+Prompt 1:
+
+Design vertical slices for each user story.
+
+- A vertical slice should represent a complete business flow or use case, not an individual screen, field, or story.
+
+- If several stories are part of the same flow, they should be grouped into a single slice.
+
+- Propose the fewest possible slices without sacrificing clarity.

@@ -1,0 +1,16 @@
+Lecture - Looking for Specific Security Issues
+
+Prompt
+
+Review only the project's authentication and authorization.
+
+Check for:
+
+* Endpoints that lack authorization when they should require it.
+* Incorrectly applied roles.
+* Insufficient claims.
+* Privilege escalation.
+* Broken Access Control.
+* Incorrect use of JWTs or cookies.
+
+Show only real issues.

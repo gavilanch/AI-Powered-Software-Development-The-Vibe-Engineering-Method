@@ -1,0 +1,7 @@
+Lecture - Multi-tenancy
+
+Prompt
+
+/Grill-me We need to implement basic multi-tenancy in the project. The idea is to support multiple clinics, with each clinic having its own URL that it can provide to patients so they can book appointments with that specific clinic.
+
+Each clinic should be able to manage its own doctors and view a dashboard containing only its own data.

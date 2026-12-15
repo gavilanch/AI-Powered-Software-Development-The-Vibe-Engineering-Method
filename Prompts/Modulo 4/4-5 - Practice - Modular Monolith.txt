@@ -1,0 +1,5 @@
+Lecture: Practice - Modular Monolith
+
+Prompt 1:
+
+Given that we've decided to build an ASP.NET Core MVC monolith with EF Core and SQL Server, group the user stories into functional system modules (we're using a modular monolith). The modules should represent business capabilities, not technical layers.

@@ -1,0 +1,16 @@
+Lecture - OWASP Top 10
+
+Prompt
+
+Review the project using the OWASP Top 10 as a checklist.
+
+For each category, indicate:
+
+* Whether it applies.
+* Evidence found.
+* Risk level.
+* How to mitigate it.
+
+Do not speculate. If you do not find sufficient evidence, state that clearly.
+
+Use the OWASP Top 10 2025.

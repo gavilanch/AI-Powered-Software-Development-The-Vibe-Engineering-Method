@@ -1,0 +1,16 @@
+Lecture - Finding Bottlenecks in our App
+
+Prompt
+
+Analyze this ASP.NET Core application as if you were an engineer specializing in performance.
+
+Your goal is not to optimize it yet, but to identify potential bottlenecks.
+
+For each potential issue, indicate:
+
+* Which part of the code could affect performance.
+* Why it could become a bottleneck.
+* What evidence would be needed to confirm the hypothesis.
+* What impact you estimate it would have if it were actually the problem.
+
+Do not suggest micro-optimizations. Prioritize only changes that could have a significant impact.
